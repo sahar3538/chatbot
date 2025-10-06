@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gemini Chat App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@^0.7.0",
+        "marked": "https://esm.sh/marked@^15.0.7"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="chat-app">
+    <h1>Gemini Chat</h1>
+    <div id="chat-container" aria-live="polite"></div>
+    <form id="chat-form">
+      <textarea id="chat-input" placeholder="Type your message..." rows="3" aria-label="Chat input"></textarea>
+      <button type="submit" aria-label="Send message">Send</button>
+    </form>
+  </main>
+  <script type="module" src="index.tsx"></script>
+</body>
+</html>
